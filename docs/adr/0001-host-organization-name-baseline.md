@@ -1,3 +1,5 @@
+**Status:** Retired
+
 # 0001: Host Organization Name Baseline (Principle IX Inevitable Disclosures)
 
 **Status**: Accepted **Date**: 2026-05-15
@@ -73,3 +75,6 @@ runtime, sourcing it from a repo-scoped secret with a generic name.
 - **Mark Principle IX as not applicable to "inherent" disclosures without a written record.** Rejected: leaves the
   baseline implicit and re-litigates the question on every future audit. ADRs are the mechanism the constitution
   expects for accepted exceptions (see "Documenting Legacy Exceptions" in `docs/governance/adr-guide.md`).
+
+
+Retired by the governance conversion. Fate: rule. Content: AGENTS.md Repo-local rules.

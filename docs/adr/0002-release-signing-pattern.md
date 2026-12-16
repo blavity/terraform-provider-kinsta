@@ -1,3 +1,5 @@
+**Status:** Retired
+
 # 0002: Release Signing Pattern for Terraform Registry Publication
 
 **Status**: Accepted **Date**: 2026-05-15
@@ -109,3 +111,6 @@ HSM-backed signing via PKCS#11 to a cloud KMS is **not** used.
   - GoReleaser `signs:` documentation — the consumer of the imported key
   - OpenTofu issue #307 — open proposal for Sigstore support (not yet
     available on the HashiCorp registry)
+
+
+Retired by the governance conversion. Fate: architecture. Content: docs/architecture.md.

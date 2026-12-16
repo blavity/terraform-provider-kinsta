@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: terraform-provider-kinsta
+  description: "Custom Terraform/OpenTofu provider for Kinsta hosting management"
+  annotations:
+    github.com/project-slug: blavity/terraform-provider-kinsta
+spec:
+  type: infra
+  lifecycle: production
+  owner: engineering

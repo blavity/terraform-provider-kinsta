@@ -3,7 +3,7 @@
 This document is the one-time maintainer setup for publishing signed
 releases to the public Terraform Registry. The architectural rationale for
 the chosen pattern (plain GPG via GitHub Actions secret, not HSM-via-PKCS#11
-to a cloud KMS) is captured in [ADR-0002](docs/adr/0002-release-signing-pattern.md).
+to a cloud KMS) is captured in [](docs/adr/0002-release-signing-pattern.md).
 
 The release flow is the canonical pattern from
 [hashicorp/terraform-provider-scaffolding-framework](https://github.com/hashicorp/terraform-provider-scaffolding-framework):
@@ -64,7 +64,7 @@ gh secret set PASSPHRASE \
 After both secrets are set, **discard the local `private.asc`** — the only
 authoritative copy lives in the repo secret. If you need to recover later,
 generate a fresh keypair and re-register with the Registry (rotation is
-cheap; see ADR-0002).
+cheap; see ).
 
 ## 4) First public release
 
