@@ -8,10 +8,3 @@
 
 Every principle applies to every task. There are no exceptions. If you have not
 read the constitution in this session, read it now before proceeding.
-
-## Task Master AI Instructions
-
-**Import Task Master's development workflow commands and guidelines, treat as if
-import is in the main CLAUDE.md file.**
-
-@./.taskmaster/CLAUDE.md
